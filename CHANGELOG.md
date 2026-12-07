@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.2
+
+- Works with Omarchy 4.6 and Qt 6.12: every theme color now comes through
+  `Commons.Color`, so Qt's own `Color` type can't hide the theme palette.
+
 ## 0.1.1
 
 - New look: a faint OMAKRAKEN, in the font of the Omarchy logo, repeats in

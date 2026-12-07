@@ -1,6 +1,7 @@
 import QtQuick
 import Quickshell
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 import "Api.js" as Api
 
@@ -19,7 +20,7 @@ Panel {
   readonly property bool dongle: !!(kraken && kraken.dongle)
   readonly property bool connected: !!(kraken && kraken.connected)
 
-  readonly property color fg: bar ? bar.foreground : Color.foreground
+  readonly property color fg: bar ? bar.foreground : Commons.Color.foreground
   readonly property color dim: Qt.darker(fg, 1.4)
   readonly property string fontFamily: bar ? bar.fontFamily : Style.font.family
 
@@ -174,7 +175,7 @@ Panel {
           width: parent.width
           wrapMode: Text.WordWrap
           text: root.kraken ? root.kraken.lastError : ""
-          color: root.bar ? root.bar.urgent : Color.urgent
+          color: root.bar ? root.bar.urgent : Commons.Color.urgent
           font.family: root.fontFamily
           font.pixelSize: Style.font.bodySmall
         }
